@@ -1,1 +1,1 @@
-e
+[LogiX nodes](https://wiki.neosvr.com/LogiX) comprise the visual scripting language of NeosVR. NeosPlus offers a variety of nodes not present in the base build, described below:
