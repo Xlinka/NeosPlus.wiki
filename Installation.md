@@ -1,1 +1,4 @@
-a
+## Installation
+1. Place and extract [NEOSPlus.dll](https://github.com/Xlinka/NeosPlus/releases/latest) into your `Libraries` folder. This folder should be at `C:\Program Files (x86)\Steam\steamapps\common\NeosVR\Libraries` for a default install.
+1. If using the Steam build, add `-LoadAssembly "NEOSPlus.dll"` to your launch arguments. If using the non-Steam build or Linux, you'll want to follow the instructions [here](https://github.com/neos-modding-group/NeosModLoader/blob/master/doc/neos_standalone_setup.md) and/or [here](https://github.com/neos-modding-group/NeosModLoader/blob/master/doc/linux.md), replacing `NeosModLoader.dll` wtih `NEOSPlus.dll` where applicable.
+1. Start the game. If you want to verify that the mod is working you can check your Neos logs, or in the contacts page of your dash check if other users are on a standard build.
