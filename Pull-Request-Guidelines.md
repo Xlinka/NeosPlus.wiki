@@ -4,13 +4,12 @@
 
 * Use of external dependencies are permitted and are considered on a case by case basis, the guidelines for external dependencies are as follows:
    * The dependency must run on Windows and Linux
-   * Use of external dependencies
    * The license is included in the source code of the pull request when applicable
    * The licensing permits the use of such code in an open source project. Libraries with the following licenses are excluded:
        * GPL
        * LGPL
-* Code submissions must run on Windows and Linux, no OS-Specific functions
-   * We have set up Github actions to test this for you
+* Code submissions must run on Windows and Linux
+   * We will set up Github actions to test this for you
 * Code submissions must not utilize OS-Specific functions
 * Code submissions must follow similar coding styles to the rest of the repo
    * For reference, [C# coding conventions](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
