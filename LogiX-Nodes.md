@@ -1,7 +1,21 @@
 [LogiX nodes](https://wiki.neosvr.com/LogiX) comprise the visual scripting language of NeosVR. 
 
 NeosPlus offers a variety of nodes not present in the base build, described below:
+
 * Logix/Avatar/NearestUser
+
+---
+* Logix/Collections/All Users
+* Logix/Collections/Append
+* Logix/Collections/Clear
+* Logix/Collections/Count
+* Logix/Collections/Foreach
+* Logix/Collections/Get
+* Logix/Collections/Insert
+* Logix/Collections/Remove
+* Logix/Collections/Set
+
+---
 * Logix/Json/JsonAddToObject
 * Logix/Json/JsonAppendToArray
 * Logix/Json/JsonCountArrayChildren
@@ -17,7 +31,11 @@ NeosPlus offers a variety of nodes not present in the base build, described belo
 * Logix/Json/JsonRemoveFromArray
 * Logix/Json/JsonRemoveFromObject
 * Logix/Json/JsonToString
+
+---
 * Logix/Locomotion/IsUserInNoclip
+
+---
 * Logix/Math/Matrix/GaussianElimination
 * Logix/Math/Matrix/GaussJordanElimination
 * Logix/Math/Random/RandomBool2
@@ -33,13 +51,23 @@ NeosPlus offers a variety of nodes not present in the base build, described belo
 * Logix/Math/Factorial
 * Logix/Math/SortNode
 * Logix/Math/MinMax
+
+---
 * Logix/Network/HTTPRequest
+
+---
 * Logix/Operators/ZeroOneI
 * Logix/Operators/DoubleInput
+
+---
 * Logix/Playback/IsPaused
 * Logix/Playback/IsStopped
+
+---
 * Logix/Slots/CreateEmptySlot
 * Logix/Slots/GetGrandparent
+
+---
 * Logix/String/CountSubstring
 * Logix/String/DecodeBase64
 * Logix/String/EncodeBase64
@@ -47,6 +75,8 @@ NeosPlus offers a variety of nodes not present in the base build, described belo
 * Logix/String/EncodeSha256
 * Logix/String/HammingDistance
 * Logix/String/HammingDistanceNonNullable
+
+---
 * Logix/Users/IsUserInSeatedMode
 
 ---
